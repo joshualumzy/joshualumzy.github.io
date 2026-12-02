@@ -63,6 +63,12 @@ if (!reduced) {
   gsap.set("[data-hero]", { opacity: 0, y: 24 });
   gsap.to("[data-hero]", { opacity: 1, y: 0, duration: D.slow, ease: EASE, stagger: 0.1, delay: 0.1 });
 
+  // Hero: fades and lifts away as you scroll past it (on the wrapper, so it doesn't fight the intro)
+  gsap.to(".hero .hero-grid", {
+    scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true },
+    opacity: 0, y: -50, scale: 0.98,
+  });
+
   // Section reveals: batched so siblings stagger
   ScrollTrigger.batch("[data-reveal]", {
     start: "top 88%",

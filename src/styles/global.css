@@ -13,9 +13,9 @@ section{padding:var(--s-6) 0 var(--s-4)}
 .mono{font-family:var(--font-mono);font-size:.8rem;letter-spacing:.02em;color:var(--muted)}
 h2{font-size:clamp(2.5rem,6vw,4.25rem)}
 
-/* editorial two-column sections: sticky heading left, content right */
+/* editorial two-column sections: heading left, content right */
 .sec{display:grid;gap:var(--s-3)}
-@media(min-width:900px){.sec{grid-template-columns:16rem 1fr;gap:var(--s-4)}.sec h2{font-size:clamp(2.2rem,3.6vw,3rem)}.sec>.sh{position:sticky;top:5.5rem;align-self:start}}
+@media(min-width:900px){.sec{grid-template-columns:16rem 1fr;gap:var(--s-4)}.sec h2{font-size:clamp(2.2rem,3.6vw,3rem)}.sec>.sh{align-self:start}}
 .sh .mono{display:block;color:var(--text);margin-bottom:.4rem}
 .stack{margin-bottom:var(--s-3)}
 
